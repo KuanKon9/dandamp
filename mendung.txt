@@ -32,7 +32,7 @@
     </script>
 
     <meta content="origin-when-cross-origin" name="referrer">
-
+    <meta name="google-site-verification" content="q5QnAlpmpt40X08nrr3INjJwjw-injWhe0X3lyzBDRg" />
     <link rel="dns-prefetch" href="//s3.envato.com">
     <link rel="preload"
         href="https://market-resized.envatousercontent.com/themeforest.net/files/344043819/MARKETICA_PREVIEW/00-marketica-preview-sale37.__large_preview.jpg?auto=format&amp;q=94&amp;cf_fit=crop&amp;gravity=top&amp;h=8000&amp;w=590&amp;s=cc700268e0638344373c64d90d02d184c75d7defef1511b43f3ecf3627a3f2d4"
@@ -66,7 +66,6 @@
     <meta name="csrf-token"content="o7V7LGbBjnF9HgzqsCOek0VUbYNaqFcrL72zjeu3cGTv2_7pn5UklFm7XFtDaDCfkbbeD4zdIzwPzjrUhXtbHQ">
     <meta name="turbo-visit-control" content="reload">
     <meta name="description" content="Sari4d™ adalah situs slot garansi yang menghadirkan peluang gampang maxwin, slot maxwin gacor, maxwin 5000, dan permainan 4D terupdate dengan RTP tinggi. Temukan akses cepat ke slot gacor gampang maxwin hari ini, lengkap dengan performa stabil, fitur unggulan, dan peluang jackpot besar setiap putaran.">
-    <meta name="google-site-verification" content="q5QnAlpmpt40X08nrr3INjJwjw-injWhe0X3lyzBDRg" />
     <meta name="viewport" content="width=device-width,initial-scale=1">
     <link rel="icon" type="image/x-icon" href="https://res.cloudinary.com/dbb5t7rye/image/upload/v1763308270/sari4dico_ced6nx.ico">
     <link rel="apple-touch-icon-precomposed" type="image/x-icon"
